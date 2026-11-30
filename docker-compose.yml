@@ -1,0 +1,11 @@
+services:
+  fassalbot:
+    build: .
+    container_name: fassalbot
+    ports:
+      - "8501:8501"
+    environment:
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+    volumes:
+      - ./fassalbot.db:/app/fassalbot.db
+    restart: unless-stopped

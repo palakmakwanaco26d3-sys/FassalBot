@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+fassalbot.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+.git
+.vscode/
